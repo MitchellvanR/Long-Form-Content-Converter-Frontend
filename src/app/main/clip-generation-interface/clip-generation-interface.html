@@ -1,0 +1,35 @@
+<article class="clip-generation-interface">
+    <section class="clip-generation-content-container">
+        <h2>{{ text.title }}</h2>
+        <input type="text" id="youtube-link" [placeholder]="text.linkInputPlaceholder">
+        <div class="hr-gray"></div>
+        <h3>{{ text.clipLength.title }}</h3>
+        <div class="settings-row">
+            <p>{{ text.clipLength.minimal }}</p>
+            <div class="input-numeric-with-unit">
+                <input type="number" class="numeric-input" [value]="constants.MINIMUM_CLIP_LENGTH">
+                <p>{{ text.clipLength.unit }}</p>
+            </div>
+        </div>
+        <div class="settings-row">
+            <p>{{ text.clipLength.maximum }}</p>
+            <div class="input-numeric-with-unit">
+                <input type="number" class="numeric-input" [value]="constants.MAXIMUM_CLIP_LENGTH">
+                <p>{{ text.clipLength.unit }}</p>
+            </div>
+        </div>
+        <h3>{{ text.clipGeneration.title }}</h3>
+        <div class="settings-row">
+            <p>{{ text.clipGeneration.maximum }}</p>
+            <div class="input-numeric-with-unit">
+                <input type="number" class="numeric-input" [value]="constants.MAXIMUM_CLIP_AMOUNT">
+                <p>{{ text.clipGeneration.unit }}</p>
+            </div>
+        </div>
+        <p>{{ text.clipGeneration.keywordsField }}</p>
+        <textarea name="keywords" [placeholder]="text.clipGeneration.keywordsInputPlaceholder" id="keywords"></textarea>
+        <button class="button-red">{{ text.clipGeneration.keywordsDeleteButton }}</button>
+        <div class="hr-gray"></div>
+        <button class="button-blue">{{ text.generateButton }}</button>
+    </section>
+</article>

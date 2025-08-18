@@ -1,0 +1,20 @@
+.content-view {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    height: 80vh;
+    justify-content: center;
+    margin: auto 0;
+    width: 75vw;
+}
+
+.content-view svg {
+    height: 20vh;
+    width: 20vh;
+}
+
+.hint {
+    color: var(--text-color-dimmed);
+    max-width: 25vw;
+    text-align: center;
+}

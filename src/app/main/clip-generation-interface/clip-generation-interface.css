@@ -1,0 +1,24 @@
+.clip-generation-interface {
+    align-items: center;
+    border-right: 1.5px solid var(--text-color-dimmed);
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    height: 80vh;
+    margin: auto 0;
+    width: 25vw;
+}
+
+.clip-generation-content-container {
+    display: flex;
+    flex-direction: column;
+    gap: 2vh;
+    height: 100%;
+    width: 80%;
+}
+
+.settings-row {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}

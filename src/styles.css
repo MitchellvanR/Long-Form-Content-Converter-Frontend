@@ -1,1 +1,97 @@
 /* You can add global styles to this file, and also import other style files */
+:root {
+    --primary-color: #76A1C5;
+    --secondary-color: #A763A6;
+    --text-color-light: #FFFFFF;
+    --text-color-dark: #505050;
+    --text-color-dimmed: #A9A9A9;
+    --input-background-color: #D9D9D9;
+    --button-red: #FF6363;
+    --button-red-hover: #ff3b3b;
+    --button-blue: var(--primary-color);
+    --button-blue-hover: #4f8ec2;
+}
+
+::-webkit-input-placeholder {
+    font-style: italic;
+}
+:-moz-placeholder {
+    font-style: italic;  
+}
+::-moz-placeholder {
+    font-style: italic;  
+}
+:-ms-input-placeholder {  
+    font-style: italic; 
+}
+
+* {
+    color: var(--text-color-dark);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    line-height: 2;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    font-size: 1.8em;
+    font-weight: normal;
+}
+
+h2 {
+    font-size: 1.5em;
+    font-weight: normal;
+}
+
+input, textarea {
+    background-color: var(--input-background-color);
+    border: none;
+    border-radius: 7.5px;
+    padding: 0 10px;
+    resize: none;
+}
+
+.input-numeric-with-unit {
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+}
+
+.numeric-input {
+    width: 44px;
+}
+
+.hr-gray {
+    border: 1px solid var(--text-color-dimmed);
+    width: 100%;
+}
+
+button {
+    border: none;
+    border-radius: 10px;
+    height: 3.5vh;
+    transition: background-color .2s ease;
+}
+
+button:hover {
+    cursor: pointer;
+}
+
+.button-red {
+    background-color: var(--button-red);
+    color: var(--text-color-light)
+}
+
+.button-red:hover {
+    background-color: var(--button-red-hover);
+}
+
+.button-blue {
+    background-color: var(--primary-color);
+    color: var(--text-color-light);
+}
+
+.button-blue:hover {
+    background-color: var(--button-blue-hover);
+}
