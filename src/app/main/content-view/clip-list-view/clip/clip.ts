@@ -1,4 +1,6 @@
-import { Component } from '@angular/core';
+import { Component, Input } from '@angular/core';
+import { TEXTCONTENT } from '../../../../text-content';
+import { Clip as ClipData } from '../../../../services/clip-service';
 
 @Component({
   selector: 'app-clip',
@@ -7,5 +9,10 @@ import { Component } from '@angular/core';
   styleUrl: './clip.css'
 })
 export class Clip {
+  @Input() activeLanguage: 'NL' | 'EN' = 'NL'
+  @Input() clipData!: ClipData
 
+  get text() {
+    return TEXTCONTENT[this.activeLanguage].contentView.clipList
+  }
 }

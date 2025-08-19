@@ -26,7 +26,13 @@ export const TEXTCONTENT = {
         contentView: {
             noClipsHint: 'Nog geen clips gegenereerd. Voer een YouTube link in en klik op “Genereer clips” om highlight clips te genereren.',
             generatingClipsHint: 'Highlights aan het genereren... <br/><br/>Even geduld, dit kan tot 10 minuten duren.',
-            errorHint: 'Er is iets fout gegaan tijdens het genereren van highlights. Probeer het opnieuw of neem contact op met een systeembeheerder.'
+            errorHint: 'Er is iets fout gegaan tijdens het genereren van highlights. Probeer het opnieuw of neem contact op met een systeembeheerder.',
+            clipList: {
+                title: 'Resultaten',
+                clipTitle: 'Highlight',
+                editButton: 'Bewerken',
+                downloadButton: 'Downloaden'
+            }
         }
     },
     EN: {
@@ -56,7 +62,13 @@ export const TEXTCONTENT = {
         contentView: {
             noClipsHint: 'No clips generated. Enter a YouTube link and click "Generate clips" to generate highlight clips.',
             generatingClipsHint: 'Generating highlights... <br/><br/>Please wait, this may take up to 10 minutes.',
-            errorHint: 'Something went wrong while generating highlights. Please try again or contact a system administrator.'
+            errorHint: 'Something went wrong while generating highlights. Please try again or contact a system administrator.',
+            clipList: {
+                title: 'Results',
+                clipTitle: 'Highlight',
+                editButton: 'Edit',
+                downloadButton: 'Download'
+            }
         }
     }
 }

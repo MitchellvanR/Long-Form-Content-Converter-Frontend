@@ -1,8 +1,8 @@
 <article class="clip-list-view">
-    <h2>Resultaten</h2>
+    <h2>{{ text.title }}</h2>
     <section class="clip-list">
         @for (clip of clipList; track i; let i = $index) {
-            <app-clip></app-clip>
+            <app-clip [activeLanguage]="activeLanguage" [clipData]="clipList[i]"></app-clip>
         }
     </section>
 </article>

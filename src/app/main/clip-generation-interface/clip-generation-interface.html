@@ -30,6 +30,6 @@
         <textarea name="keywords" [placeholder]="text.clipGeneration.keywordsInputPlaceholder" id="keywords"></textarea>
         <button class="button-red">{{ text.clipGeneration.keywordsDeleteButton }}</button>
         <div class="hr-gray"></div>
-        <button class="button-blue">{{ text.generateButton }}</button>
+        <button (click)="submitClipData()" class="button-blue">{{ text.generateButton }}</button>
     </section>
 </article>

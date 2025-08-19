@@ -1,8 +1,8 @@
 <div class="clip-card">
-    <h3>Clip</h3>
-    <video src="https://videos.pexels.com/video-files/3195394/3195394-uhd_2560_1440_25fps.mp4" controls class="clip"></video>
+    <h3>{{ clipData.title }}</h3>
+    <video [src]="clipData.url" controls class="clip"></video>
     <div class="action-buttons">
-        <button class="button-blue">Bewerken</button>
-        <button class="button-blue-border">Downloaden</button>
+        <button class="button-blue">{{ text.editButton }}</button>
+        <button class="button-blue-border">{{ text.downloadButton }}</button>
     </div>
 </div>

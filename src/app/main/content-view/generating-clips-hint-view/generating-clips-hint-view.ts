@@ -1,4 +1,4 @@
-import { Component, Input } from '@angular/core';
+import { Component, Inject } from '@angular/core';
 import { TEXTCONTENT } from '../../../text-content';
 
 @Component({
@@ -11,7 +11,7 @@ import { TEXTCONTENT } from '../../../text-content';
   ]
 })
 export class GeneratingClipsHintView {
-  @Input() activeLanguage: 'NL' | 'EN' = 'NL'
+  constructor(@Inject('activeLanguage') public activeLanguage: 'NL' | 'EN') {}
 
   get text() {
     return TEXTCONTENT[this.activeLanguage].contentView
