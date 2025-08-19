@@ -15,12 +15,15 @@
 ::-webkit-input-placeholder {
     font-style: italic;
 }
+
 :-moz-placeholder {
     font-style: italic;  
 }
+
 ::-moz-placeholder {
     font-style: italic;  
 }
+
 :-ms-input-placeholder {  
     font-style: italic; 
 }
@@ -40,7 +43,7 @@ h1 {
 }
 
 h2 {
-    font-size: 1.5em;
+    font-size: 1.6em;
     font-weight: normal;
 }
 
@@ -70,6 +73,7 @@ input, textarea {
 button {
     border: none;
     border-radius: 10px;
+    color: var(--text-color-light);
     height: 3.5vh;
     transition: background-color .2s ease;
 }
@@ -80,7 +84,6 @@ button:hover {
 
 .button-red {
     background-color: var(--button-red);
-    color: var(--text-color-light)
 }
 
 .button-red:hover {
@@ -89,9 +92,20 @@ button:hover {
 
 .button-blue {
     background-color: var(--primary-color);
-    color: var(--text-color-light);
 }
 
-.button-blue:hover {
+.button-blue-border {
+    background-color: transparent;
+    border: 2px solid var(--primary-color);
+    box-sizing: border-box;
+    color: var(--text-color-dark);
+}
+
+.button-blue:hover, .button-blue-border:hover {
     background-color: var(--button-blue-hover);
+}
+
+.button-blue-border:hover {
+    border: 2px solid var(--button-blue-hover);
+    color: var(--text-color-light);
 }
