@@ -1,0 +1,25 @@
+.clip-list-view {
+    display: flex;
+    flex-direction: column;
+    height: 80vh;
+}
+
+.clip-list {
+    display: grid;
+    gap: 3vw;
+    grid-template-columns: 1fr 1fr;
+    overflow-x: hidden;
+    overflow-y: auto;
+    padding-right: 3vw;
+}
+
+.clip-list::-webkit-scrollbar {
+    background-color: var(--input-background-color);
+    border-radius: 10px;
+    width: 8px;
+}
+
+.clip-list::-webkit-scrollbar-thumb {
+    background-color: var(--text-color-dark);
+    border-radius: 10px;
+}

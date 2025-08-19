@@ -1,0 +1,18 @@
+.clip-card {
+    height: 35vh;
+    width: 27.5vw;
+}
+
+.clip {
+    width: 100%;
+}
+
+.action-buttons {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.action-buttons button {
+    width: 13vw;
+}

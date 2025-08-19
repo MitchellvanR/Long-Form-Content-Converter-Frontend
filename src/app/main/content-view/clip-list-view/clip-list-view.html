@@ -1,0 +1,8 @@
+<article class="clip-list-view">
+    <h2>Resultaten</h2>
+    <section class="clip-list">
+        @for (clip of clipList; track i; let i = $index) {
+            <app-clip></app-clip>
+        }
+    </section>
+</article>
