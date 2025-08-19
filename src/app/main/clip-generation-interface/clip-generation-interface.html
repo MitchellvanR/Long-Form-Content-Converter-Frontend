@@ -7,14 +7,14 @@
         <div class="settings-row">
             <p>{{ text.clipLength.minimal }}</p>
             <div class="input-numeric-with-unit">
-                <input type="number" class="numeric-input" [value]="constants.MINIMUM_CLIP_LENGTH">
+                <input type="number" class="numeric-input" [value]="constants.DEFAULT_MINIMUM_CLIP_LENGTH">
                 <p>{{ text.clipLength.unit }}</p>
             </div>
         </div>
         <div class="settings-row">
             <p>{{ text.clipLength.maximum }}</p>
             <div class="input-numeric-with-unit">
-                <input type="number" class="numeric-input" [value]="constants.MAXIMUM_CLIP_LENGTH">
+                <input type="number" class="numeric-input" [value]="constants.DEFAULT_MAXIMUM_CLIP_LENGTH">
                 <p>{{ text.clipLength.unit }}</p>
             </div>
         </div>
@@ -22,7 +22,7 @@
         <div class="settings-row">
             <p>{{ text.clipGeneration.maximum }}</p>
             <div class="input-numeric-with-unit">
-                <input type="number" class="numeric-input" [value]="constants.MAXIMUM_CLIP_AMOUNT">
+                <input type="number" class="numeric-input" [value]="constants.DEFAULT_MAXIMUM_CLIP_AMOUNT">
                 <p>{{ text.clipGeneration.unit }}</p>
             </div>
         </div>
