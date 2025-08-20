@@ -1,4 +1,4 @@
 <main class="main">
-    <app-clip-generation-interface [activeLanguage]="activeLanguage" (generateClips)="handleGenerateClips($event)"></app-clip-generation-interface>
+    <app-clip-generation-interface [activeLanguage]="activeLanguage" [state]="clipState" (generateClips)="handleGenerateClips($event)"></app-clip-generation-interface>
     <app-content-view [activeLanguage]="activeLanguage" [state]="clipState" [clips]="clips"></app-content-view>
 </main>

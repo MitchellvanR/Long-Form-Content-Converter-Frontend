@@ -8,6 +8,7 @@
     display: grid;
     gap: 3vw;
     grid-template-columns: 1fr 1fr;
+    height: 100%;
     overflow-x: hidden;
     overflow-y: auto;
     padding-right: 3vw;

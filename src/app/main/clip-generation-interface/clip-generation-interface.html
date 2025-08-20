@@ -27,9 +27,9 @@
             </div>
         </div>
         <p>{{ text.clipGeneration.keywordsField }}</p>
-        <textarea name="keywords" [placeholder]="text.clipGeneration.keywordsInputPlaceholder" id="keywords"></textarea>
-        <button class="button-red">{{ text.clipGeneration.keywordsDeleteButton }}</button>
+        <textarea name="keywords" #keywords [placeholder]="text.clipGeneration.keywordsInputPlaceholder" id="keywords"></textarea>
+        <button (click)="keywords.value = ''" class="button-red">{{ text.clipGeneration.keywordsDeleteButton }}</button>
         <div class="hr-gray"></div>
-        <button (click)="submitClipData()" class="button-blue">{{ text.generateButton }}</button>
+        <button (click)="submitClipData()" [disabled]="state === 'generating'" class="button-blue">{{ text.generateButton }}</button>
     </section>
 </article>

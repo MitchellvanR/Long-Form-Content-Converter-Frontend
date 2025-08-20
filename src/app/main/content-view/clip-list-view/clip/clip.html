@@ -2,7 +2,7 @@
     <h3>{{ clipData.title }}</h3>
     <video [src]="clipData.url" controls class="clip"></video>
     <div class="action-buttons">
-        <button class="button-blue">{{ text.editButton }}</button>
-        <button class="button-blue-border">{{ text.downloadButton }}</button>
+        <button class="button-blue" disabled>{{ text.editButton }}</button>
+        <button class="button-blue-border" (click)="download()">{{ text.downloadButton }}</button>
     </div>
 </div>

@@ -82,6 +82,13 @@ button:hover {
     cursor: pointer;
 }
 
+button:disabled, button:disabled:hover {
+  background-color: #ccc;
+  color: var(--text-color-dark);
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
 .button-red {
     background-color: var(--button-red);
 }

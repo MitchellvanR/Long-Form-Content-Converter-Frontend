@@ -3,6 +3,8 @@ import { TEXTCONTENT } from '../../text-content';
 import { CONSTANTS } from '../../constants';
 import { ClipGenerationData } from '../../models/clip-generation-data';
 
+type ClipGenerationState = 'no-clips' | 'generating' | 'error' | 'ready';
+
 @Component({
   selector: 'app-clip-generation-interface',
   imports: [],
@@ -11,6 +13,7 @@ import { ClipGenerationData } from '../../models/clip-generation-data';
 })
 export class ClipGenerationInterface {
   @Input() activeLanguage: 'NL' | 'EN' = 'NL'
+  @Input() state: ClipGenerationState = 'no-clips'
 
   @Output() generateClips = new EventEmitter<ClipGenerationData>()
 

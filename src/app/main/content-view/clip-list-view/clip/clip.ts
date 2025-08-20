@@ -15,4 +15,22 @@ export class Clip {
   get text() {
     return TEXTCONTENT[this.activeLanguage].contentView.clipList
   }
+
+  download() {
+    fetch(this.clipData.url)
+      .then(response => response.blob())
+      .then(blob => {
+        const blobUrl = window.URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = blobUrl;
+        a.download = this.clipData.title + '.mp4';
+        a.click();
+        window.URL.revokeObjectURL(blobUrl);
+      })
+      .catch(err => {
+        console.error('Download failed:', err);
+        alert('Failed to download clip.');
+      });
+  }
+
 }
