@@ -2,6 +2,7 @@ import { Component, inject } from '@angular/core';
 import { Header } from './header/header';
 import { Main } from './main/main';
 import { OidcSecurityService } from 'angular-auth-oidc-client';
+import { CONSTANTS } from './constants';
 
 @Component({
   selector: 'app-root',
@@ -32,6 +33,16 @@ export class App {
         this.oidcSecurityService.authorize();
       }
     });
+  }
+
+  logout() {
+    this.oidcSecurityService.logoff().subscribe(() => {
+      if (window.sessionStorage) {
+        window.sessionStorage.clear();
+      }
+
+      window.location.href = `https://${CONSTANTS.COGNITO_DOMAIN}.auth.${CONSTANTS.COGNITO_REGION}.amazoncognito.com/logout?client_id=${CONSTANTS.COGNITO_CLIENT_ID}&logout_uri=${window.location.origin}`;
+    })
   }
 
   onLanguageChange(lang: 'NL' | 'EN') {

@@ -7,5 +7,6 @@ export const CONSTANTS = {
     GENERATE_CLIPS_ENDPOINT: '/highlights',
     COGNITO_REGION: 'eu-central-1',
     USER_POOL_ID: 'eu-central-1_vo8Q3AaUw',
+    COGNITO_DOMAIN: 'eu-central-1vo8q3aauw',
     COGNITO_CLIENT_ID: '6s6dt9iqp7vbkkpmftjmhgl7s1'
 }

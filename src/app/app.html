@@ -1,5 +1,5 @@
 @if (isAuthenticated) {
-    <app-header [activeLanguage]="activeLanguage" (languageChange)="onLanguageChange($event)"></app-header>
+    <app-header [activeLanguage]="activeLanguage" (languageChange)="onLanguageChange($event)" (logout)="logout()"></app-header>
     <app-main [activeLanguage]="activeLanguage"></app-main>
 } @else {
     <p>Loading authentication...</p>

@@ -21,7 +21,7 @@ export const appConfig: ApplicationConfig = {
         scope: 'openid email profile',
         responseType: 'code',
         silentRenew: true,
-        useRefreshToken: true,
+        useRefreshToken: true
       },
     }),
   ]
