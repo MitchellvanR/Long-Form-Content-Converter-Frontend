@@ -11,7 +11,7 @@ import { CONSTANTS } from './constants';
   styleUrl: './app.css'
 })
 export class App {
-  protected title = 'LFCC-Frontend-V2';
+  protected title = 'LFCC';
   activeLanguage: 'NL' | 'EN' = 'NL';
   private readonly oidcSecurityService = inject(OidcSecurityService);
 

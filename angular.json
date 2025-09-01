@@ -3,7 +3,7 @@
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
-    "LFCC-Frontend-V2": {
+    "LFCC": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -62,10 +62,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "LFCC-Frontend-V2:build:production"
+              "buildTarget": "LFCC:build:production"
             },
             "development": {
-              "buildTarget": "LFCC-Frontend-V2:build:development"
+              "buildTarget": "LFCC:build:development"
             }
           },
           "defaultConfiguration": "development"

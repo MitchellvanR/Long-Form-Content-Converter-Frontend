@@ -17,9 +17,9 @@ export const TEXTCONTENT = {
                 title: 'Clipgeneratie',
                 maximum: 'Maximaal aantal clips:',
                 unit: 'clips',
-                keywordsField: 'Keywords:',
-                keywordsInputPlaceholder: 'Voer uw keywords in...',
-                keywordsDeleteButton: 'Verwijder keywords'
+                keywordsField: 'Trefwoorden:',
+                keywordsInputPlaceholder: 'Voer uw trefwoorden in...',
+                keywordsDeleteButton: 'Verwijder trefwoorden'
             },
             generateButton: 'Genereer clips'
         },
